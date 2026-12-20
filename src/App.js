@@ -239,6 +239,7 @@ const toggleAudio = () => {
 useEffect(() => {
   const audio = new Audio(songs[clueNumber + clueOverallNumber]);
   audioRef.current = audio;
+  console.log("hello");
 
   return () => {
     audio.pause();
@@ -400,7 +401,7 @@ useEffect(() => {
             }}>capeesh</div>
           </div>
           <div>
-            <div className="button back below" style={{marginTop: "20px"}} role="button" onClick={() => {setPage("page9")}}>back</div>
+            <div className="button back below" style={{marginTop: "10px"}} role="button" onClick={() => {setPage("page9")}}>back</div>
           </div>
         </div>
       )}
@@ -439,7 +440,7 @@ useEffect(() => {
               setIsPlaying(false);
               setFlash(true);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
@@ -579,7 +580,7 @@ useEffect(() => {
               setValue("yoga");
               setIsPlaying(false);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
@@ -721,7 +722,7 @@ useEffect(() => {
               setIsPlaying(false);
               setFlash(true);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
@@ -863,7 +864,7 @@ useEffect(() => {
               setValue("west hollywood");
               setIsPlaying(false);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
@@ -1006,7 +1007,7 @@ useEffect(() => {
               setValue("swimming pool");
               setIsPlaying(false);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
@@ -1148,7 +1149,7 @@ useEffect(() => {
               setValue("roof");
               setIsPlaying(false);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
@@ -1290,7 +1291,7 @@ useEffect(() => {
               setValue("ice cream");
               setIsPlaying(false);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
@@ -1432,7 +1433,7 @@ useEffect(() => {
               setValue("movie");
               setIsPlaying(false);
               }}>back</div>
-            <div style={isCorrect === false ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
+            <div style={(isCorrect === false || showLink === false) ? {display: "none"} : {display: "block"}} className="button next-clue" role="button" onClick={() => {
               setIsCorrect(false);
               setIsError(false);
               setValue();
